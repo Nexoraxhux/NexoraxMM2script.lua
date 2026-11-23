@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://koons.wtf/run/eyJpZCI6Imtvb25zXzdlMWE3NzcxZjJjNWU1NTEiLCJraW5kIjoibG9hZGVyIiwidmlzdWFsIjp7ImlkIjoiY3VzdG9tIiwidXJsIjoiaHR0cHM6Ly9rb29ucy53dGYvbHVhL21tMmh1Yi5sdWF1In19"))()
+loadstring(game:HttpGet("https://koons.wtf/run/eyJpZCI6Imtvb25zXzdlMWE3NzcxZjJjNWU1NTEiLCJ2aXN1YWwiOnsiaWQiOiJkZWZhdWx0IiwidXJsIjoiIn19",true))()
