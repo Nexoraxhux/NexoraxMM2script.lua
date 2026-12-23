@@ -1,1 +1,3 @@
-loadstring(game:HttpGet("https://cdn.sourceb.in/bins/3ImhZP9Cie/0"))()
+```lua
+loadstring(game:HttpGet("https://cdn.sourceb.in/bins/FX6yGkfur2/0"))()
+```
